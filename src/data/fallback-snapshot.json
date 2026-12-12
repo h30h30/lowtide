@@ -1,0 +1,2645 @@
+{
+    "dataSource":  "live",
+    "fetchedAt":  "2026-12-12T11:57:30.468Z",
+    "solPriceUsd":  58.06,
+    "pools":  [
+                  {
+                      "address":  "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+                      "name":  "USDT / USDC",
+                      "dex":  "byreal",
+                      "lane":  "safe",
+                      "category":  "stable",
+                      "pinned":  true,
+                      "selectionReason":  "Pinned benchmark: High-turnover Solana stablecoin pair for depeg skew monitoring.",
+                      "isConcentrated":  true,
+                      "baseSymbol":  "USDT",
+                      "quoteSymbol":  "USDC",
+                      "baseMint":  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+                      "quoteMint":  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                      "isStableQuote":  true,
+                      "tvlUsd":  1088257.3525,
+                      "vol24hUsd":  7063147.62869938,
+                      "buyVol24hUsd":  3555712.21403405,
+                      "sellVol24hUsd":  3507435.41466532,
+                      "basePriceUsd":  0.9995620954229655,
+                      "quotePriceUsd":  0.999492216633347,
+                      "feePct":  0.01,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  null,
+                      "poolCreatedAt":  "2026-05-01T00:02:19Z",
+                      "poolAgeHours":  5411.919379166667,
+                      "baseLiquidityUsd":  910761.7073556761,
+                      "quoteLiquidityUsd":  177495.64514432475,
+                      "reserveSkew":  {
+                                          "baseSharePct":  83.68991996823428,
+                                          "quoteSharePct":  16.310080031765704,
+                                          "skewFromBalancedPct":  33.68991996823428,
+                                          "status":  "critical"
+                                      },
+                      "maxDepeg30dPct":  3.782231530438085,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  0.9998657335138905,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4231567.978501811
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  0.994240494340988,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7147382.7361107115
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  0.9945650565186075,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7444474.0176637415
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  0.9963675403146528,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  20604498.070436146
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  1.0003407672854192,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  8876172.875350697
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  0.9961122190506004,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5790208.486691768
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  0.9963439026988706,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4355996.803420767
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  0.9987114577608406,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5948489.647740435
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  0.9979850781714474,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6424761.322418383
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  0.9941316995555398,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3237947.91143511
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  0.9949257355702349,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2690167.2268437427
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  1.001623259759992,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  9034500.54327061
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  0.9991211318235428,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4956354.864821181
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  0.9959964720187535,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5178647.8008218715
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  0.9989161441977712,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1746656.6004683673
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  0.9963086684249303,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4578296.6642094515
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  0.9967167082419325,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6075423.45892385
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  0.9942609472663471,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6136273.366910514
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  0.9960464732691366,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6595608.452582166
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  0.9961877943461717,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  8739679.003193837
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  0.9951830805438986,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3866544.125413743
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  1.0002262268744766,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  11027710.16676247
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  0.9961882945636239,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  16424023.099211197
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  1.0022126582945372,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  20060379.983869173
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  1.0025418219403082,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  10708975.300881563
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  0.9993166285039975,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  31741444.356060818
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  0.9959139879284215,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  12632441.36236298
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  1.0034514190430706,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  21815959.201730818
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  1.0028950635904637,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  13183963.346141208
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  1.001873389227329,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7792614.193967158
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  0.9995620954229654,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2230310.903601906
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  31741444.356060818,
+                                          "recentAvgDailyVolumeUsd":  5011462.548784532,
+                                          "decayFromPeakPct":  84.21161150523503,
+                                          "daysSincePeak":  5,
+                                          "halfLifeDays":  1.8775364315797602
+                                      },
+                      "weekendGap":  null,
+                      "liquidityEvents":  {
+                                              "supported":  false,
+                                              "eventCount":  0,
+                                              "addedUsd":  0,
+                                              "removedUsd":  0,
+                                              "netFlowUsd":  0,
+                                              "latestEventAt":  null
+                                          }
+                  },
+                  {
+                      "address":  "49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6",
+                      "name":  "NVDAx / USDC",
+                      "dex":  "raydium-clmm",
+                      "lane":  "safe",
+                      "category":  "stock",
+                      "pinned":  true,
+                      "selectionReason":  "Pinned benchmark: Tokenized Nvidia stock on Solana â used for NYSE vs. Weekend gap audit.",
+                      "isConcentrated":  true,
+                      "baseSymbol":  "NVDAx",
+                      "quoteSymbol":  "USDC",
+                      "baseMint":  "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+                      "quoteMint":  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                      "isStableQuote":  true,
+                      "tvlUsd":  2357721.4285,
+                      "vol24hUsd":  1922011.63977279,
+                      "buyVol24hUsd":  964768.639866716,
+                      "sellVol24hUsd":  957242.999906072,
+                      "basePriceUsd":  127.86310179281061,
+                      "quotePriceUsd":  0.9965833466445422,
+                      "feePct":  0.25,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  null,
+                      "poolCreatedAt":  "2026-05-01T00:00:33Z",
+                      "poolAgeHours":  5411.948823611111,
+                      "baseLiquidityUsd":  1903294.5703442472,
+                      "quoteLiquidityUsd":  454426.8581557535,
+                      "reserveSkew":  {
+                                          "baseSharePct":  80.72601569198685,
+                                          "quoteSharePct":  19.273984308013144,
+                                          "skewFromBalancedPct":  30.726015691986845,
+                                          "status":  "critical"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  168.53200426497756,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  23034887.891052444
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  161.63237714631998,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  10511609.710342273
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  160.69208863417404,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5395609.022892261
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  165.51954344468922,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4572747.081943936
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  155.93066440744113,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5953021.537866216
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  161.79774128904185,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  9794260.282583484
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  152.0454928961018,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5157105.296244276
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  145.65684605475175,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4002591.258541946
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  130.10209557063158,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4685719.671896367
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  130.2981197839898,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1828802.8301776978
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  135.6544940963239,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1644475.308501132
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  165.49010562131417,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  31625270.98761446
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  153.136564687811,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  8996243.391310042
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  150.82021136009078,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5053398.13527164
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  150.74131499720008,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2530332.6647890504
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  149.33466212526653,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4965887.547936714
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  148.3666456868057,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1372392.454382796
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  151.32608528957147,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1624933.0993887442
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  153.21297348929411,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3816242.614356412
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  156.80289243007894,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4098619.3751316466
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  150.2180809087759,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3432955.0334320166
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  150.42063561002175,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5324028.48529918
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  134.13049565249634,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4793874.104481891
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  133.73432013753308,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1691460.700491821
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  140.6144799762479,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2579727.5874435566
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  130.5044827446851,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2856906.5354924267
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  130.30019251697476,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3228434.1282316074
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  136.98367690796738,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  8420846.526580734
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  125.2156386965243,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3654670.4233225402
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  128.0986013517468,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2609067.2955146795
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  127.8631017928106,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  391399.4500509809
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  31625270.98761446,
+                                          "recentAvgDailyVolumeUsd":  1500233.3727828301,
+                                          "decayFromPeakPct":  95.25621970679595,
+                                          "daysSincePeak":  19,
+                                          "halfLifeDays":  4.3203233274955615
+                                      },
+                      "weekendGap":  {
+                                         "marketHoursAvgHourlyVolUsd":  223514.1163602991,
+                                         "offHoursAvgHourlyVolUsd":  131403.41871150493,
+                                         "events":  [
+                                                        {
+                                                            "fridayCloseTs":  1795809600,
+                                                            "mondayOpenTs":  1796050800,
+                                                            "fridayClosePrice":  150.5317715938327,
+                                                            "mondayOpenPrice":  149.11330417639743,
+                                                            "weekendVolumeUsd":  5467708.402661425,
+                                                            "weekendFeeYieldBps":  57.95203639348954,
+                                                            "gapMovePct":  -0.9423043404169884,
+                                                            "gapIlBps":  -0.11204613389548257,
+                                                            "netWeekendBps":  57.83999025959406
+                                                        },
+                                                        {
+                                                            "fridayCloseTs":  1796414400,
+                                                            "mondayOpenTs":  1796655600,
+                                                            "fridayClosePrice":  139.37338877944555,
+                                                            "mondayOpenPrice":  129.8517334722588,
+                                                            "weekendVolumeUsd":  7214912.530844252,
+                                                            "weekendFeeYieldBps":  76.47058745119053,
+                                                            "gapMovePct":  -6.831759915269419,
+                                                            "gapIlBps":  -6.2560414746826165,
+                                                            "netWeekendBps":  70.2145459765079
+                                                        }
+                                                    ],
+                                         "avgWeekendNetBps":  64.02726811805098,
+                                         "verdict":  "fees_covered_gap"
+                                     },
+                      "liquidityEvents":  {
+                                              "supported":  false,
+                                              "eventCount":  0,
+                                              "addedUsd":  0,
+                                              "removedUsd":  0,
+                                              "netFlowUsd":  0,
+                                              "latestEventAt":  null
+                                          }
+                  },
+                  {
+                      "address":  "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
+                      "name":  "TSLAx / USDC",
+                      "dex":  "raydium-clmm",
+                      "lane":  "safe",
+                      "category":  "stock",
+                      "pinned":  true,
+                      "selectionReason":  "Pinned benchmark: Tokenized Tesla stock on Solana â used for NYSE vs. Weekend gap audit.",
+                      "isConcentrated":  true,
+                      "baseSymbol":  "TSLAx",
+                      "quoteSymbol":  "USDC",
+                      "baseMint":  "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+                      "quoteMint":  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                      "isStableQuote":  true,
+                      "tvlUsd":  1915872.6453,
+                      "vol24hUsd":  883408.930401228,
+                      "buyVol24hUsd":  452703.471153638,
+                      "sellVol24hUsd":  430705.45924759,
+                      "basePriceUsd":  350.71437743615326,
+                      "quotePriceUsd":  0.9970115695358865,
+                      "feePct":  0.25,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  null,
+                      "poolCreatedAt":  "2026-02-11T11:43:11Z",
+                      "poolAgeHours":  7296.2382683333335,
+                      "baseLiquidityUsd":  1336077.2165463103,
+                      "quoteLiquidityUsd":  579795.4287536906,
+                      "reserveSkew":  {
+                                          "baseSharePct":  69.73726671362844,
+                                          "quoteSharePct":  30.262733286371553,
+                                          "skewFromBalancedPct":  19.737266713628443,
+                                          "status":  "balanced"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  399.1349828215813,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2126347.5871378006
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  385.8503312689731,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2117120.4203189006
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  382.8246903824132,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  347304.6881077487
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  390.8177680296905,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  410146.88116615923
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  380.53456171999903,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1610197.8670261824
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  383.23366321460117,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1570384.9543672185
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  384.29259455332203,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1534770.4387931512
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  372.76404024185024,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1902119.7824532746
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  351.04033301267066,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3418698.608365631
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  355.1165419756366,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1032616.4723644713
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  360.4097815248443,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2125672.8586598425
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  383.9561109211271,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2744317.1413272447
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  385.2395179789362,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2466355.405087816
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  381.1481077453157,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3571703.97254223
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  384.22734886239607,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  391286.64409241953
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  399.2952282171094,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1999646.4757666404
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  400.38086184492886,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  258319.8902551283
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  403.2885697421787,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1082673.3804782499
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  413.7217242683355,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2502091.262745791
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  421.4455327222136,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2291247.6684536617
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  421.44940762320425,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1125679.1745768439
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  423.2627722786978,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1672745.9873150473
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  406.8755028012642,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2539357.032157352
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  406.33431373597284,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1420204.0000707796
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  413.28755334318447,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  490697.8519866586
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  365.9178807716581,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5197821.727712728
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  363.18676677143463,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1959668.7997777772
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  355.00155918815756,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1503083.9660804197
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  346.9560757605407,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2321354.2178740567
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  349.5493881283882,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1222515.99813604
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  350.7143774361532,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  52884.17490673808
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  5197821.727712728,
+                                          "recentAvgDailyVolumeUsd":  637700.0865213891,
+                                          "decayFromPeakPct":  87.73139749827462,
+                                          "daysSincePeak":  5,
+                                          "halfLifeDays":  1.6518238337239157
+                                      },
+                      "weekendGap":  {
+                                         "marketHoursAvgHourlyVolUsd":  121984.18224038993,
+                                         "offHoursAvgHourlyVolUsd":  64651.42554299352,
+                                         "events":  [
+                                                        {
+                                                            "fridayCloseTs":  1795809600,
+                                                            "mondayOpenTs":  1796050800,
+                                                            "fridayClosePrice":  399.20601810334387,
+                                                            "mondayOpenPrice":  403.7585713517088,
+                                                            "weekendVolumeUsd":  3132368.7262665993,
+                                                            "weekendFeeYieldBps":  40.85259307584788,
+                                                            "gapMovePct":  1.1404019583658664,
+                                                            "gapIlBps":  -0.160727717014586,
+                                                            "netWeekendBps":  40.69186535883329
+                                                        },
+                                                        {
+                                                            "fridayCloseTs":  1796414400,
+                                                            "mondayOpenTs":  1796655600,
+                                                            "fridayClosePrice":  408.8627601450294,
+                                                            "mondayOpenPrice":  359.6280446460793,
+                                                            "weekendVolumeUsd":  6522025.330984345,
+                                                            "weekendFeeYieldBps":  85.06075438782759,
+                                                            "gapMovePct":  -12.041868396497124,
+                                                            "gapIlBps":  -20.54385079643839,
+                                                            "netWeekendBps":  64.5169035913892
+                                                        }
+                                                    ],
+                                         "avgWeekendNetBps":  52.604384475111246,
+                                         "verdict":  "fees_covered_gap"
+                                     },
+                      "liquidityEvents":  {
+                                              "supported":  false,
+                                              "eventCount":  0,
+                                              "addedUsd":  0,
+                                              "removedUsd":  0,
+                                              "netFlowUsd":  0,
+                                              "latestEventAt":  null
+                                          }
+                  },
+                  {
+                      "address":  "AGXrswVDRoUf62UX9voTXv6TCGw6fBUEwDpyUd9YdZfD",
+                      "name":  "USDY / USDC",
+                      "dex":  "orca",
+                      "lane":  "safe",
+                      "category":  "rwa",
+                      "pinned":  true,
+                      "selectionReason":  "Pinned benchmark: Ondo USDY yield-bearing RWA pool â illustrates low swap-fee turnover vs TVL.",
+                      "isConcentrated":  true,
+                      "baseSymbol":  "USDY",
+                      "quoteSymbol":  "USDC",
+                      "baseMint":  "A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6",
+                      "quoteMint":  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                      "isStableQuote":  true,
+                      "tvlUsd":  2930534.1903,
+                      "vol24hUsd":  607.2128934402,
+                      "buyVol24hUsd":  491.5178567954,
+                      "sellVol24hUsd":  115.6950366448,
+                      "basePriceUsd":  1.1560408616935285,
+                      "quotePriceUsd":  0.9994970562146526,
+                      "feePct":  0.01,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  0,
+                      "poolCreatedAt":  "2026-03-28T05:23:14Z",
+                      "poolAgeHours":  6222.570768333333,
+                      "baseLiquidityUsd":  677784.4213909602,
+                      "quoteLiquidityUsd":  2252749.7689090404,
+                      "reserveSkew":  {
+                                          "baseSharePct":  23.128357404408067,
+                                          "quoteSharePct":  76.87164259559192,
+                                          "skewFromBalancedPct":  26.871642595591933,
+                                          "status":  "elevated"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  1.1470950982447887,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  40776.78872435764
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  1.1498106468927396,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  183608.35008211792
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  1.150569500752408,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  22431.869641059457
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  1.1496688816328566,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  59739.52676255097
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  1.1513531939115333,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  105107.7166918734
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  1.1497680559268972,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  18971.882216526476
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  1.1535550992891543,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  11206.24897209205
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  1.1517020992184466,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  11050.862752285271
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  1.1519893296351764,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  152711.0443999012
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  1.1488246850413595,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  165279.12442158602
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  1.1548834233130738,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  69434.89077955931
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  1.1558911613472225,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  24495.837272966088
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  1.1532202640202063,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  218107.9173976125
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  1.1565643985192995,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  36044.92438631086
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  1.1545849034772224,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3213.996446131775
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  1.153544658344683,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  56413.51790046275
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  1.1524110774498455,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6255.673578870289
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  1.1543083746486655,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3054.275884115418
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  1.1575566808483146,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  8394.773379623453
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  1.1563687517781376,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  139166.0177047384
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  1.1528223700435152,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  15391.647114152744
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  1.1487644314539358,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  50296.12122559851
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  1.147871104599544,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  18933.66861711409
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  1.1492284764726564,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  86847.08019363269
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  1.1471795297107277,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4852.099474646388
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  1.1522162852150597,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  11818.683027937755
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  1.1528971204926584,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  124693.06197613166
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  1.153813947522658,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  12250.471368681552
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  1.1537731500754618,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1643.0357997041763
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  1.154281280596486,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3681.387609274656
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  1.1560408616935285,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  294.88134217406537
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  218107.9173976125,
+                                          "recentAvgDailyVolumeUsd":  1988.1344757243605,
+                                          "decayFromPeakPct":  99.08846295015509,
+                                          "daysSincePeak":  18,
+                                          "halfLifeDays":  2.65585321738794
+                                      },
+                      "weekendGap":  null,
+                      "liquidityEvents":  {
+                                              "supported":  false,
+                                              "eventCount":  0,
+                                              "addedUsd":  0,
+                                              "removedUsd":  0,
+                                              "netFlowUsd":  0,
+                                              "latestEventAt":  null
+                                          }
+                  },
+                  {
+                      "address":  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+                      "name":  "Punch / SOL",
+                      "dex":  "pumpswap",
+                      "lane":  "degen",
+                      "pinned":  true,
+                      "selectionReason":  "Pinned benchmark: PumpSwap pool with live liquidity add/remove event tracking.",
+                      "isConcentrated":  false,
+                      "baseSymbol":  "Punch",
+                      "quoteSymbol":  "SOL",
+                      "baseMint":  "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+                      "quoteMint":  "So11111111111111111111111111111111111111112",
+                      "isStableQuote":  false,
+                      "tvlUsd":  353598.1144,
+                      "vol24hUsd":  6418448.5182427,
+                      "buyVol24hUsd":  3202282.38491763,
+                      "sellVol24hUsd":  3216166.13332507,
+                      "basePriceUsd":  0.002626413780035223,
+                      "quotePriceUsd":  58.15034142029602,
+                      "feePct":  0.25,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  99.9794812386984,
+                      "poolCreatedAt":  "2026-02-05T09:01:05Z",
+                      "poolAgeHours":  7442.939935,
+                      "baseLiquidityUsd":  176967.0907962726,
+                      "quoteLiquidityUsd":  176631.02360372484,
+                      "reserveSkew":  {
+                                          "baseSharePct":  50.04752106683572,
+                                          "quoteSharePct":  49.952478933164286,
+                                          "skewFromBalancedPct":  0.04752106683572066,
+                                          "status":  "balanced"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  0.00020730574952157815,
+                                             "quoteUsd":  81.65059423316242,
+                                             "volumeUsd":  50777.49292547441
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  0.00031553963161671427,
+                                             "quoteUsd":  78.15356118410891,
+                                             "volumeUsd":  1278154.0028020162
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  0.00023253781000157165,
+                                             "quoteUsd":  70.3178730167732,
+                                             "volumeUsd":  110530.82875129033
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  0.0002572280786618892,
+                                             "quoteUsd":  72.7882561691906,
+                                             "volumeUsd":  47957.24151867001
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  0.00022367542409492539,
+                                             "quoteUsd":  71.59548473264022,
+                                             "volumeUsd":  32513.546755262647
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  0.00023925814234061153,
+                                             "quoteUsd":  75.15327993318688,
+                                             "volumeUsd":  25372.261597031542
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  0.0002094606022629117,
+                                             "quoteUsd":  73.30237199650871,
+                                             "volumeUsd":  22108.58000772711
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  0.00019370367172181994,
+                                             "quoteUsd":  73.22126949957942,
+                                             "volumeUsd":  11133.324279345456
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  0.0002066781212461208,
+                                             "quoteUsd":  68.83548308126969,
+                                             "volumeUsd":  84855.18819541496
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  0.00021234025760015368,
+                                             "quoteUsd":  70.28824171604798,
+                                             "volumeUsd":  16799.696195629112
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  0.0002080964688858105,
+                                             "quoteUsd":  70.75811229165627,
+                                             "volumeUsd":  4447.086073071518
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  0.00020465242971791725,
+                                             "quoteUsd":  72.04820920637108,
+                                             "volumeUsd":  11128.379270328973
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  0.00019587911989077037,
+                                             "quoteUsd":  69.82779859614138,
+                                             "volumeUsd":  8484.43373343461
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  0.0002078101757943581,
+                                             "quoteUsd":  70.48952883550287,
+                                             "volumeUsd":  5336.248724406972
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  0.0002212324769362042,
+                                             "quoteUsd":  70.98402956174723,
+                                             "volumeUsd":  11749.194376019328
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  0.00021777629438359238,
+                                             "quoteUsd":  71.69388281348861,
+                                             "volumeUsd":  8979.770825873686
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  0.0002106365081557863,
+                                             "quoteUsd":  70.60506979486419,
+                                             "volumeUsd":  13184.494102513037
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  0.00022096160543442342,
+                                             "quoteUsd":  71.25688443469852,
+                                             "volumeUsd":  3063.3600024677917
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  0.00022223101148058835,
+                                             "quoteUsd":  72.72880317202682,
+                                             "volumeUsd":  10803.418861037893
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  0.00022364756867931704,
+                                             "quoteUsd":  72.60938629400216,
+                                             "volumeUsd":  23366.202969275517
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  0.00021658167168510283,
+                                             "quoteUsd":  70.57491113909904,
+                                             "volumeUsd":  9746.534665806414
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  0.00020999463678160409,
+                                             "quoteUsd":  68.97732087476115,
+                                             "volumeUsd":  7824.457423322381
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  0.00017309617822190753,
+                                             "quoteUsd":  57.95152440513836,
+                                             "volumeUsd":  3842.6685437411493
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  0.00017464096983874216,
+                                             "quoteUsd":  56.4917664283889,
+                                             "volumeUsd":  5023.484469854356
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  0.00018459740245437264,
+                                             "quoteUsd":  61.397252019757005,
+                                             "volumeUsd":  9626.814800708762
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  0.00017238267886946762,
+                                             "quoteUsd":  59.377732983807775,
+                                             "volumeUsd":  9732.393044241613
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  0.00019159079664960794,
+                                             "quoteUsd":  60.20727857675911,
+                                             "volumeUsd":  4502.940309840111
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  0.0003119634285066503,
+                                             "quoteUsd":  62.42290035012274,
+                                             "volumeUsd":  389347.55944385263
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  0.00046662708401627143,
+                                             "quoteUsd":  58.05929741166098,
+                                             "volumeUsd":  317622.9543392892
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  0.003140976138183142,
+                                             "quoteUsd":  57.403731085142766,
+                                             "volumeUsd":  14474085.73161482
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  0.0026264137800352224,
+                                             "quoteUsd":  58.150341420295966,
+                                             "volumeUsd":  1026723.4975672784
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  14474085.73161482,
+                                          "recentAvgDailyVolumeUsd":  7750404.61459105,
+                                          "decayFromPeakPct":  46.45323540082165,
+                                          "daysSincePeak":  1,
+                                          "halfLifeDays":  1.109719414767359
+                                      },
+                      "weekendGap":  null,
+                      "liquidityEvents":  {
+                                              "supported":  true,
+                                              "eventCount":  3,
+                                              "addedUsd":  213.69520413417308,
+                                              "removedUsd":  243.90207249415778,
+                                              "netFlowUsd":  -30.206868359984696,
+                                              "latestEventAt":  "2026-12-11T11:26:37Z"
+                                          }
+                  },
+                  {
+                      "address":  "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+                      "name":  "ANT / USDC",
+                      "dex":  "meteora",
+                      "lane":  "degen",
+                      "pinned":  false,
+                      "selectionReason":  "Auto-discovered via CoinGecko Megafilter (Solana, TVL $25K-$250M, Vol24h \u003e= $50K, Age \u003e= 72h)",
+                      "isConcentrated":  true,
+                      "baseSymbol":  "ANT",
+                      "quoteSymbol":  "USDC",
+                      "baseMint":  "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+                      "quoteMint":  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                      "isStableQuote":  true,
+                      "tvlUsd":  165030.8608,
+                      "vol24hUsd":  16202752.5662937,
+                      "buyVol24hUsd":  8110212.11629914,
+                      "sellVol24hUsd":  8092540.44999457,
+                      "basePriceUsd":  121.09017086068651,
+                      "quotePriceUsd":  1.0019565541261126,
+                      "feePct":  0.2,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  null,
+                      "poolCreatedAt":  "2026-11-19T19:25:09Z",
+                      "poolAgeHours":  544.5388241666667,
+                      "baseLiquidityUsd":  124625.61784680547,
+                      "quoteLiquidityUsd":  40405.24295319481,
+                      "reserveSkew":  {
+                                          "baseSharePct":  75.51655323293646,
+                                          "quoteSharePct":  24.483446767063544,
+                                          "skewFromBalancedPct":  25.51655323293646,
+                                          "status":  "elevated"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  94.12939537746875,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  805013.3238640806
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  88.87668799105066,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5770261.153661905
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  90.63186372828781,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  723195.9486033977
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  90.6448634186976,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  373477.1453601801
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  87.17494207802932,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1106306.8511524345
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  80.61772670822116,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3172284.008628707
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  84.28671907397377,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2288112.325716417
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  83.33599900117581,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  399341.831508721
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  91.31241105426088,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  765309.6732550063
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  91.82080273704814,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  130059.63357610125
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  93.35760598617804,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  251984.8726851576
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  105.30602656479917,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1139843.9732350116
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  109.15985014939693,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3173086.6160740796
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  110.89592658847099,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  20088223.57176065
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  122.9143309630398,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  28834776.749950565
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  124.70755403712964,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  34819556.36725752
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  128.98925728056253,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1571891.4192199027
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  125.0863326758754,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  917971.5870049412
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  111.69513652089711,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  19506740.194207888
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  113.96425746481634,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  23104359.609422047
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  120.06070416355597,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  14284053.443891756
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  114.3341472159478,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  14844473.719492193
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  121.15985342710898,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  20394757.850726426
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  121.0901708606865,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2251125.999961567
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  34819556.36725752,
+                                          "recentAvgDailyVolumeUsd":  11322941.925343996,
+                                          "decayFromPeakPct":  67.48108503762703,
+                                          "daysSincePeak":  8,
+                                          "halfLifeDays":  4.936294118978969
+                                      },
+                      "weekendGap":  null,
+                      "liquidityEvents":  {
+                                              "supported":  false,
+                                              "eventCount":  0,
+                                              "addedUsd":  0,
+                                              "removedUsd":  0,
+                                              "netFlowUsd":  0,
+                                              "latestEventAt":  null
+                                          }
+                  },
+                  {
+                      "address":  "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb",
+                      "name":  "JLP / USDC",
+                      "dex":  "orca",
+                      "lane":  "degen",
+                      "pinned":  false,
+                      "selectionReason":  "Auto-discovered via CoinGecko Megafilter (Solana, TVL $25K-$250M, Vol24h \u003e= $50K, Age \u003e= 72h)",
+                      "isConcentrated":  true,
+                      "baseSymbol":  "JLP",
+                      "quoteSymbol":  "USDC",
+                      "baseMint":  "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+                      "quoteMint":  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                      "isStableQuote":  true,
+                      "tvlUsd":  417785.1002,
+                      "vol24hUsd":  3251521.17965858,
+                      "buyVol24hUsd":  1628858.16938967,
+                      "sellVol24hUsd":  1622663.01026892,
+                      "basePriceUsd":  3.2492771443696973,
+                      "quotePriceUsd":  0.9995420755663972,
+                      "feePct":  0.05,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  0,
+                      "poolCreatedAt":  "2026-05-01T00:00:08Z",
+                      "poolAgeHours":  5411.955768611111,
+                      "baseLiquidityUsd":  363994.2372708816,
+                      "quoteLiquidityUsd":  53790.86292911931,
+                      "reserveSkew":  {
+                                          "baseSharePct":  87.12475315578064,
+                                          "quoteSharePct":  12.87524684421936,
+                                          "skewFromBalancedPct":  37.12475315578064,
+                                          "status":  "critical"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  3.973985984659315,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  487210.54170840036
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  3.8680671668346513,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1030290.856347861
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  3.6441503619939133,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1289870.678465059
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  3.720398466668206,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1105320.9268446672
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  3.690594613305792,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1112087.848392273
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  3.773571427406592,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  617754.1501210427
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  3.7326821762440447,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  557734.4214660329
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  3.7043135141413295,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  566246.4398433041
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  3.5741703938016616,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  914338.6868080366
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  3.618173251465748,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  825251.9684693632
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  3.6429408342939635,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  803884.9607538122
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  3.6787008886286645,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1071849.6495453534
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  3.6125911282805503,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  621692.055768894
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  3.6348801971416815,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1796168.8084775566
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  3.6508942284534225,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2070065.724723496
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  3.6487264632535004,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1251514.1890483722
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  3.6277674519251533,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  615684.0063958227
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  3.6478920446545198,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  691456.8562236226
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  3.681710869164218,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  855494.3840713789
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  3.6810518075233456,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3358378.8741321955
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  3.622545268065124,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1765031.7792795543
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  3.5427616248395304,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4145604.6083000577
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  3.1977723186798075,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4019875.263997547
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  3.144432522806205,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3079419.4726303346
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  3.3121507840164224,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1873185.927438033
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  3.2652569825220628,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1269982.8883464513
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  3.280031941010115,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  872772.1989692295
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  3.3937232298608033,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1216317.7705429706
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  3.2382695785013214,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  756215.4840283196
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  3.221228995324861,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2666271.2102621477
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  3.2492771443696973,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  902520.9662341519
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  4145604.6083000577,
+                                          "recentAvgDailyVolumeUsd":  1784396.0882481497,
+                                          "decayFromPeakPct":  56.95691565289297,
+                                          "daysSincePeak":  9,
+                                          "halfLifeDays":  7.400423394600724
+                                      },
+                      "weekendGap":  null,
+                      "liquidityEvents":  {
+                                              "supported":  false,
+                                              "eventCount":  0,
+                                              "addedUsd":  0,
+                                              "removedUsd":  0,
+                                              "netFlowUsd":  0,
+                                              "latestEventAt":  null
+                                          }
+                  },
+                  {
+                      "address":  "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5",
+                      "name":  "MU / USDC",
+                      "dex":  "meteora",
+                      "lane":  "degen",
+                      "pinned":  false,
+                      "selectionReason":  "Auto-discovered via CoinGecko Megafilter (Solana, TVL $25K-$250M, Vol24h \u003e= $50K, Age \u003e= 72h)",
+                      "isConcentrated":  true,
+                      "baseSymbol":  "MU",
+                      "quoteSymbol":  "USDC",
+                      "baseMint":  "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1",
+                      "quoteMint":  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                      "isStableQuote":  true,
+                      "tvlUsd":  3523237.4851,
+                      "vol24hUsd":  9562554.06009038,
+                      "buyVol24hUsd":  5311700.58951633,
+                      "sellVol24hUsd":  4250853.47057405,
+                      "basePriceUsd":  766.091845963444,
+                      "quotePriceUsd":  1.0019359109454318,
+                      "feePct":  0.2,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  null,
+                      "poolCreatedAt":  "2026-06-22T14:13:27Z",
+                      "poolAgeHours":  4149.733824166667,
+                      "baseLiquidityUsd":  950178.5433679785,
+                      "quoteLiquidityUsd":  2573058.941732017,
+                      "reserveSkew":  {
+                                          "baseSharePct":  26.968904236127894,
+                                          "quoteSharePct":  73.0310957638721,
+                                          "skewFromBalancedPct":  23.031095763872106,
+                                          "status":  "elevated"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  813.9238723898429,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  101148.13858633311
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  763.6342194743087,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  508507.03287046024
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  757.9860718497752,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  11492.534835707545
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  780.8724067994763,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  10562.97740763135
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  720.8947971303991,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  33395.53121309064
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  741.3305019964674,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  22006.72409577849
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  713.6922269826545,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  14201.149066100774
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  684.3495063710154,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  78855.34373136342
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  652.2037329805039,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5287.238331952007
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  652.2037329805039,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  0
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  652.2037329805039,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  0
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  706.4700334970161,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2658.7753188941037
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  652.414735811047,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1703.4745502174926
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  655.8582350410445,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  63.26117649205173
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  607.064174816282,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  203893.87100345106
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  644.5591630080212,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1092965.6905907006
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  645.8690863185973,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  84778.62520634719
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  668.2928908640639,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1071420.0756673773
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  698.1441259136092,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4680896.905719067
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  717.7973577205005,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5025784.398423091
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  709.5528798729109,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3769189.373086159
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  768.527006681615,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5548438.357107293
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  714.2645432001324,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6490718.890370464
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  727.4253928189049,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  29658.835572587537
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  743.3168803424599,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6644.076856501922
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  670.0475692546307,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  517650.12784126017
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  659.3771882531753,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1133855.102689776
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  744.7051279441299,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  9002144.609893585
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  707.4041386188899,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  13948773.799646892
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  761.6674026757807,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  11290469.565279223
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  766.0918459634439,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  315900.38727046933
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  13948773.799646892,
+                                          "recentAvgDailyVolumeUsd":  5803184.976274846,
+                                          "decayFromPeakPct":  58.396450758834796,
+                                          "daysSincePeak":  2,
+                                          "halfLifeDays":  1.5807509010103016
+                                      },
+                      "weekendGap":  null,
+                      "liquidityEvents":  {
+                                              "supported":  false,
+                                              "eventCount":  0,
+                                              "addedUsd":  0,
+                                              "removedUsd":  0,
+                                              "netFlowUsd":  0,
+                                              "latestEventAt":  null
+                                          }
+                  },
+                  {
+                      "address":  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+                      "name":  "ZEC / SOL",
+                      "dex":  "orca",
+                      "lane":  "degen",
+                      "pinned":  false,
+                      "selectionReason":  "Auto-discovered via CoinGecko Megafilter (Solana, TVL $25K-$250M, Vol24h \u003e= $50K, Age \u003e= 72h)",
+                      "isConcentrated":  true,
+                      "baseSymbol":  "ZEC",
+                      "quoteSymbol":  "SOL",
+                      "baseMint":  "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+                      "quoteMint":  "So11111111111111111111111111111111111111112",
+                      "isStableQuote":  false,
+                      "tvlUsd":  2867011.4415,
+                      "vol24hUsd":  5043768.35721926,
+                      "buyVol24hUsd":  2668208.21364213,
+                      "sellVol24hUsd":  2375560.14357713,
+                      "basePriceUsd":  745.5981309367418,
+                      "quotePriceUsd":  58.00734336634877,
+                      "feePct":  0.05,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  0,
+                      "poolCreatedAt":  "2026-05-09T02:35:31Z",
+                      "poolAgeHours":  5217.366046388889,
+                      "baseLiquidityUsd":  1665473.3597978295,
+                      "quoteLiquidityUsd":  1201538.0817021725,
+                      "reserveSkew":  {
+                                          "baseSharePct":  58.09092128793405,
+                                          "quoteSharePct":  41.90907871206595,
+                                          "skewFromBalancedPct":  8.090921287934052,
+                                          "status":  "balanced"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  954.1748042919282,
+                                             "quoteUsd":  81.51052418919403,
+                                             "volumeUsd":  8981883.252679845
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  932.2876168480132,
+                                             "quoteUsd":  78.01479254553044,
+                                             "volumeUsd":  9542388.368810635
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  860.8837527526715,
+                                             "quoteUsd":  70.15045498415269,
+                                             "volumeUsd":  11306998.205621036
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  914.9138696774202,
+                                             "quoteUsd":  72.62765236160553,
+                                             "volumeUsd":  7793488.967180289
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  902.5651515963705,
+                                             "quoteUsd":  71.45843036353199,
+                                             "volumeUsd":  8094208.175749068
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  966.8920773291387,
+                                             "quoteUsd":  75.01828600718916,
+                                             "volumeUsd":  8652190.826581867
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  914.5820780960955,
+                                             "quoteUsd":  73.72393589073529,
+                                             "volumeUsd":  5416140.122027
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  893.9080874292713,
+                                             "quoteUsd":  73.04122982384565,
+                                             "volumeUsd":  5125014.720771417
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  760.9982422664723,
+                                             "quoteUsd":  68.87477778522312,
+                                             "volumeUsd":  4377951.756173531
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  777.541225378614,
+                                             "quoteUsd":  70.13723401187286,
+                                             "volumeUsd":  3698642.783847391
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  798.5463096729233,
+                                             "quoteUsd":  70.58065373904464,
+                                             "volumeUsd":  1921449.147978259
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  775.1987003288896,
+                                             "quoteUsd":  71.8587733404926,
+                                             "volumeUsd":  4885685.716138926
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  741.2015878998726,
+                                             "quoteUsd":  69.87610458615299,
+                                             "volumeUsd":  2402886.4464883883
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  772.2711318077859,
+                                             "quoteUsd":  70.40781999059548,
+                                             "volumeUsd":  3522087.548931273
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  679.5333228804973,
+                                             "quoteUsd":  70.73720418443948,
+                                             "volumeUsd":  3390349.7908973536
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  733.4917353830718,
+                                             "quoteUsd":  71.45231189548001,
+                                             "volumeUsd":  4239176.212915497
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  720.5701971846993,
+                                             "quoteUsd":  70.59467550724372,
+                                             "volumeUsd":  1795142.3640651908
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  750.6613213235713,
+                                             "quoteUsd":  71.24856737174863,
+                                             "volumeUsd":  2243363.4266737537
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  846.6825084415182,
+                                             "quoteUsd":  72.63742886469907,
+                                             "volumeUsd":  4208773.816587634
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  829.9088397579566,
+                                             "quoteUsd":  72.53467111261295,
+                                             "volumeUsd":  4545192.562651245
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  769.073729285757,
+                                             "quoteUsd":  70.44813726614724,
+                                             "volumeUsd":  2221083.2484078547
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  946.1227766584938,
+                                             "quoteUsd":  68.87498585627668,
+                                             "volumeUsd":  21940308.915566973
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  907.889155961486,
+                                             "quoteUsd":  57.53421021817725,
+                                             "volumeUsd":  26072653.293989196
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  828.3538112764281,
+                                             "quoteUsd":  56.53908857562727,
+                                             "volumeUsd":  20785668.544290245
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  818.5996056781511,
+                                             "quoteUsd":  61.226076906853415,
+                                             "volumeUsd":  15629443.242225159
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  739.2876996695737,
+                                             "quoteUsd":  59.132304526749245,
+                                             "volumeUsd":  11321584.834668726
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  766.9314883146643,
+                                             "quoteUsd":  59.61475385256896,
+                                             "volumeUsd":  8629821.429921083
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  798.0340667070295,
+                                             "quoteUsd":  62.478731817840156,
+                                             "volumeUsd":  8008025.1675692415
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  747.1143494659914,
+                                             "quoteUsd":  57.987867268784534,
+                                             "volumeUsd":  9363810.849673182
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  716.6071725496585,
+                                             "quoteUsd":  57.24945174597759,
+                                             "volumeUsd":  5822052.46417347
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  745.5981309367417,
+                                             "quoteUsd":  58.007343366348906,
+                                             "volumeUsd":  1704256.504572144
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  26072653.293989196,
+                                          "recentAvgDailyVolumeUsd":  3763154.4843728067,
+                                          "decayFromPeakPct":  85.56666081529814,
+                                          "daysSincePeak":  8,
+                                          "halfLifeDays":  2.8647928918549663
+                                      },
+                      "weekendGap":  null,
+                      "liquidityEvents":  {
+                                              "supported":  false,
+                                              "eventCount":  0,
+                                              "addedUsd":  0,
+                                              "removedUsd":  0,
+                                              "netFlowUsd":  0,
+                                              "latestEventAt":  null
+                                          }
+                  },
+                  {
+                      "address":  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+                      "name":  "ZEC / USDC",
+                      "dex":  "orca",
+                      "lane":  "degen",
+                      "pinned":  false,
+                      "selectionReason":  "Auto-discovered via CoinGecko Megafilter (Solana, TVL $25K-$250M, Vol24h \u003e= $50K, Age \u003e= 72h)",
+                      "isConcentrated":  true,
+                      "baseSymbol":  "ZEC",
+                      "quoteSymbol":  "USDC",
+                      "baseMint":  "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+                      "quoteMint":  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                      "isStableQuote":  true,
+                      "tvlUsd":  3137034.7555,
+                      "vol24hUsd":  3419695.54285209,
+                      "buyVol24hUsd":  1807940.17435857,
+                      "sellVol24hUsd":  1611755.36849352,
+                      "basePriceUsd":  745.535806093796,
+                      "quotePriceUsd":  0.9990486794330327,
+                      "feePct":  0.05,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  0,
+                      "poolCreatedAt":  "2026-05-01T00:05:06Z",
+                      "poolAgeHours":  5411.8729908333335,
+                      "baseLiquidityUsd":  2428166.043434586,
+                      "quoteLiquidityUsd":  708868.7120654127,
+                      "reserveSkew":  {
+                                          "baseSharePct":  77.40322414909205,
+                                          "quoteSharePct":  22.596775850907942,
+                                          "skewFromBalancedPct":  27.403224149092054,
+                                          "status":  "elevated"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  954.4725783388774,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6605746.207963559
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  932.3958285135133,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7555244.611641954
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  861.0915024271454,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6487765.0234460095
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  914.2959810493129,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6467789.065302874
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  902.6146815713013,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7558343.5485480465
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  967.6565731066563,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  14940262.948939431
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  914.6940848612167,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  9958095.972222175
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  894.3811072942486,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  8973374.036115717
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  761.2815601748879,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  13028680.11353593
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  777.3630754980411,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7082447.174336994
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  798.6769324874155,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3555817.8366228547
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  773.1341670265555,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6686585.857804405
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  739.3498554663392,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3850263.1961734733
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  769.7689601407865,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5176488.914583665
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  681.4795454977999,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3627373.892517383
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  735.8653260923601,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5965272.504925311
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  717.691820457801,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2634886.7984838635
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  751.1845843695194,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3943679.619789187
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  846.6004708893965,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7470022.05689122
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  827.9217045456865,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  10612785.505117528
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  768.5958646861969,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5970416.897050094
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  944.6099215159198,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  27930184.478766732
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  906.5758980676922,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  21256925.87554265
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  825.5805475417563,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  17986586.761080645
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  818.7550615686854,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  11392476.370406272
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  741.848755091817,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  8608081.796524912
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  771.3165902760688,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  5723379.112192422
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  795.5999261146497,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6984229.207905777
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  743.408827681764,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7752890.408860479
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  718.1444445282058,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4085091.567624966
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  745.5972714633291,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1194525.0728904644
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  27930184.478766732,
+                                          "recentAvgDailyVolumeUsd":  2639808.3202577154,
+                                          "decayFromPeakPct":  90.54854678004519,
+                                          "daysSincePeak":  9,
+                                          "halfLifeDays":  2.644476554386101
+                                      },
+                      "weekendGap":  null,
+                      "liquidityEvents":  {
+                                              "supported":  false,
+                                              "eventCount":  0,
+                                              "addedUsd":  0,
+                                              "removedUsd":  0,
+                                              "netFlowUsd":  0,
+                                              "latestEventAt":  null
+                                          }
+                  },
+                  {
+                      "address":  "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+                      "name":  "PUMP / USDC",
+                      "dex":  "pumpswap",
+                      "lane":  "degen",
+                      "pinned":  false,
+                      "selectionReason":  "Auto-discovered via CoinGecko Megafilter (Solana, TVL $25K-$250M, Vol24h \u003e= $50K, Age \u003e= 72h)",
+                      "isConcentrated":  false,
+                      "baseSymbol":  "PUMP",
+                      "quoteSymbol":  "USDC",
+                      "baseMint":  "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+                      "quoteMint":  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                      "isStableQuote":  true,
+                      "tvlUsd":  17466846.1292,
+                      "vol24hUsd":  1149453.72950333,
+                      "buyVol24hUsd":  557033.96195282,
+                      "sellVol24hUsd":  592419.76755051,
+                      "basePriceUsd":  0.0023370757838088274,
+                      "quotePriceUsd":  1.0019559795516721,
+                      "feePct":  0.25,
+                      "feeSource":  "dex_default",
+                      "lockedLiquidityPct":  0.00000212547701361601,
+                      "poolCreatedAt":  "2026-05-01T00:00:00Z",
+                      "poolAgeHours":  5411.9579908333335,
+                      "baseLiquidityUsd":  8734887.509400293,
+                      "quoteLiquidityUsd":  8731958.619799675,
+                      "reserveSkew":  {
+                                          "baseSharePct":  50.00838413981252,
+                                          "quoteSharePct":  49.99161586018749,
+                                          "skewFromBalancedPct":  0.008384139812520175,
+                                          "status":  "balanced"
+                                      },
+                      "maxDepeg30dPct":  null,
+                      "history30d":  [
+                                         {
+                                             "timestampSec":  1794441600,
+                                             "baseUsd":  0.0034839665950460864,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1956738.3411218487
+                                         },
+                                         {
+                                             "timestampSec":  1794528000,
+                                             "baseUsd":  0.0034496888405683547,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4146672.395219924
+                                         },
+                                         {
+                                             "timestampSec":  1794614400,
+                                             "baseUsd":  0.002924311119872461,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  6040861.8104036115
+                                         },
+                                         {
+                                             "timestampSec":  1794700800,
+                                             "baseUsd":  0.00297867733740655,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3798752.8352416526
+                                         },
+                                         {
+                                             "timestampSec":  1794787200,
+                                             "baseUsd":  0.002844928108009163,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2848985.218656484
+                                         },
+                                         {
+                                             "timestampSec":  1794873600,
+                                             "baseUsd":  0.002805031962189204,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3764256.739548669
+                                         },
+                                         {
+                                             "timestampSec":  1794960000,
+                                             "baseUsd":  0.0026002949794241407,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3019583.7847101516
+                                         },
+                                         {
+                                             "timestampSec":  1795046400,
+                                             "baseUsd":  0.0026470608846700192,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2976601.7500492735
+                                         },
+                                         {
+                                             "timestampSec":  1795132800,
+                                             "baseUsd":  0.002423020563069459,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4307006.267043454
+                                         },
+                                         {
+                                             "timestampSec":  1795219200,
+                                             "baseUsd":  0.002354648346068531,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3806043.0566357938
+                                         },
+                                         {
+                                             "timestampSec":  1795305600,
+                                             "baseUsd":  0.0025887915120812125,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2171570.763754294
+                                         },
+                                         {
+                                             "timestampSec":  1795392000,
+                                             "baseUsd":  0.002533788609616329,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  4017011.8596077384
+                                         },
+                                         {
+                                             "timestampSec":  1795478400,
+                                             "baseUsd":  0.0024423117577666255,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2869691.2138372893
+                                         },
+                                         {
+                                             "timestampSec":  1795564800,
+                                             "baseUsd":  0.0025770724749995698,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  3580532.194343536
+                                         },
+                                         {
+                                             "timestampSec":  1795651200,
+                                             "baseUsd":  0.0025706041537875667,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1829265.9697661095
+                                         },
+                                         {
+                                             "timestampSec":  1795737600,
+                                             "baseUsd":  0.0025997130283552604,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2082666.4157074864
+                                         },
+                                         {
+                                             "timestampSec":  1795824000,
+                                             "baseUsd":  0.002544496421912281,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1012838.6011357724
+                                         },
+                                         {
+                                             "timestampSec":  1795910400,
+                                             "baseUsd":  0.002673206927155293,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2173140.4732501493
+                                         },
+                                         {
+                                             "timestampSec":  1795996800,
+                                             "baseUsd":  0.00281316119424567,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2510501.3886890383
+                                         },
+                                         {
+                                             "timestampSec":  1796083200,
+                                             "baseUsd":  0.002884798795933987,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2677520.395682988
+                                         },
+                                         {
+                                             "timestampSec":  1796169600,
+                                             "baseUsd":  0.0028222126208889095,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2205340.121005782
+                                         },
+                                         {
+                                             "timestampSec":  1796256000,
+                                             "baseUsd":  0.002597774366321889,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7255188.459445721
+                                         },
+                                         {
+                                             "timestampSec":  1796342400,
+                                             "baseUsd":  0.002206352454051498,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  8860096.768005118
+                                         },
+                                         {
+                                             "timestampSec":  1796428800,
+                                             "baseUsd":  0.00220040136148902,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  7581165.181154151
+                                         },
+                                         {
+                                             "timestampSec":  1796515200,
+                                             "baseUsd":  0.0023710625252196904,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2698256.8901123935
+                                         },
+                                         {
+                                             "timestampSec":  1796601600,
+                                             "baseUsd":  0.002334792675159535,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1967612.042030353
+                                         },
+                                         {
+                                             "timestampSec":  1796688000,
+                                             "baseUsd":  0.002372195533122086,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2238895.1647296743
+                                         },
+                                         {
+                                             "timestampSec":  1796774400,
+                                             "baseUsd":  0.002504101882551771,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  2406004.732841859
+                                         },
+                                         {
+                                             "timestampSec":  1796860800,
+                                             "baseUsd":  0.002394269633399645,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1995606.7789552715
+                                         },
+                                         {
+                                             "timestampSec":  1796947200,
+                                             "baseUsd":  0.002358830633298854,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  1293758.446560397
+                                         },
+                                         {
+                                             "timestampSec":  1797033600,
+                                             "baseUsd":  0.002337078890479409,
+                                             "quoteUsd":  1,
+                                             "volumeUsd":  394297.3068743926
+                                         }
+                                     ],
+                      "volumeDecay":  {
+                                          "peakDailyVolumeUsd":  8860096.768005118,
+                                          "recentAvgDailyVolumeUsd":  844027.8767173948,
+                                          "decayFromPeakPct":  90.4738300402623,
+                                          "daysSincePeak":  8,
+                                          "halfLifeDays":  2.358518447442118
+                                      },
+                      "weekendGap":  null,
+                      "liquidityEvents":  {
+                                              "supported":  true,
+                                              "eventCount":  20,
+                                              "addedUsd":  2567.26525879784,
+                                              "removedUsd":  778.163880432328,
+                                              "netFlowUsd":  1789.1013783655121,
+                                              "latestEventAt":  "2026-12-11T16:48:26Z"
+                                          }
+                  }
+              ]
+}
