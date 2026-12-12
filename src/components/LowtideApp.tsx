@@ -13,11 +13,17 @@ import {
   type WindowDays,
 } from "../lib/clientMetrics";
 import { SAMPLE_TREASURY_WALLET, type RiskLevel } from "../lib/config";
-import { simulateLpVsHodl } from "../lib/math/lpMath";
+import { simulateLpVsHodl, type RiskAuditResult } from "../lib/math/lpMath";
 import type { PoolRecord, PoolsApiResponse, WalletScanResponse } from "../lib/types";
 import { EquityChart } from "./EquityChart";
+import { LowtideLogo } from "./LowtideLogo";
 
 const PAPER_STORAGE_KEY = "lowtide_paper_positions_v1";
+
+type TaggedPaperPosition = PaperPosition & {
+  sourceKind?: "sandbox" | "wallet" | "treasury";
+  sourceAddress?: string | null;
+};
 
 type ActiveTab = "safe" | "degen" | "paper";
 
@@ -46,6 +52,62 @@ function fmtUtcIso(iso: string): string {
   return `${iso.slice(0, 16).replace("T", " ")} UTC`;
 }
 
+function RiskBadgeTooltip({
+  risk,
+  pool,
+  compact = false,
+  align = "right",
+}: {
+  risk: RiskAuditResult;
+  pool: PoolRecord;
+  compact?: boolean;
+  align?: "left" | "right";
+}) {
+  const isStableClmm = pool.category === "stable" && pool.isConcentrated;
+  return (
+    <span className="group/risk relative inline-flex shrink-0 items-center">
+      <span
+        className={`inline-flex cursor-help items-center gap-1 rounded-full border font-mono ${
+          compact ? "px-2 py-0.5 text-[10px] uppercase" : "px-2.5 py-0.5 text-xs"
+        } ${getRiskBadgeClasses(risk.level)}`}
+      >
+        <span>{compact ? `${risk.level} risk` : risk.headline}</span>
+        <span className="opacity-70" aria-hidden="true">ⓘ</span>
+      </span>
+
+      <span
+        role="tooltip"
+        className={`pointer-events-none invisible absolute top-full z-50 mt-2 w-72 rounded-xl border border-slate-700 bg-slate-950/95 p-3 text-left font-sans text-[11px] leading-relaxed text-slate-200 opacity-0 shadow-2xl shadow-black/70 backdrop-blur transition-all duration-150 group-hover/risk:visible group-hover/risk:opacity-100 ${
+          align === "right" ? "right-0" : "left-0"
+        }`}
+      >
+        <span className="mb-1.5 block font-mono text-[10px] font-semibold uppercase tracking-wider text-cyan-300">
+          Why {risk.level} risk?
+        </span>
+        {risk.flags.length === 0 ? (
+          <span className="block text-emerald-300">
+            No elevated structural risk flags triggered under current thresholds.
+          </span>
+        ) : (
+          <span className="block space-y-1">
+            {risk.flags.map((f, idx) => (
+              <span key={idx} className="flex items-start gap-1.5 text-slate-300">
+                <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-amber-400" />
+                <span>{f}</span>
+              </span>
+            ))}
+          </span>
+        )}
+        {isStableClmm && (risk.level === "critical" || risk.level === "high") && (
+          <span className="mt-2 block border-t border-slate-800 pt-1.5 text-[10px] text-slate-400">
+            Note: In CLMM stablecoin pools, reserves skew sharply near tick edges and brief OHLCV wicks can occur even while the $1 peg holds — inspect reserve split &amp; 30d deviation below.
+          </span>
+        )}
+      </span>
+    </span>
+  );
+}
+
 export function LowtideApp() {
   const initialData = fallbackSnapshot as unknown as PoolsApiResponse;
 
@@ -71,8 +133,9 @@ export function LowtideApp() {
   const [walletLoading, setWalletLoading] = useState<boolean>(false);
   const [walletError, setWalletError] = useState<string | null>(null);
 
-  const [paperPositions, setPaperPositions] = useState<PaperPosition[]>([]);
+  const [paperPositions, setPaperPositions] = useState<TaggedPaperPosition[]>([]);
   const [paperNotice, setPaperNotice] = useState<string | null>(null);
+  const [paperFilter, setPaperFilter] = useState<"all" | "wallet" | "sandbox">("all");
 
   async function fetchPools(forceRefresh = false) {
     setLoadingPools(true);
@@ -98,7 +161,7 @@ export function LowtideApp() {
     try {
       const raw = localStorage.getItem(PAPER_STORAGE_KEY);
       if (raw) {
-        const parsed = JSON.parse(raw) as PaperPosition[];
+        const parsed = JSON.parse(raw) as TaggedPaperPosition[];
         if (Array.isArray(parsed)) setPaperPositions(parsed);
       }
     } catch {
@@ -106,7 +169,7 @@ export function LowtideApp() {
     }
   }, []);
 
-  function savePaperPositions(next: PaperPosition[]) {
+  function savePaperPositions(next: TaggedPaperPosition[]) {
     setPaperPositions(next);
     try {
       localStorage.setItem(PAPER_STORAGE_KEY, JSON.stringify(next));
@@ -181,7 +244,14 @@ export function LowtideApp() {
   }, [auditedPools, selectedAddress, activeTab, visiblePools]);
 
   function openPaperPosition(audit: ComputedPoolAudit) {
-    const pos: PaperPosition = {
+    const sampleTreasury = "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM";
+    const sourceKind: "sandbox" | "wallet" | "treasury" = walletData?.address
+      ? walletData.address === sampleTreasury
+        ? "treasury"
+        : "wallet"
+      : "sandbox";
+    const sourceAddress = walletData?.address ?? null;
+    const pos: TaggedPaperPosition = {
       id: `${audit.pool.address}-${Date.now()}`,
       poolAddress: audit.pool.address,
       poolName: audit.pool.name,
@@ -194,6 +264,8 @@ export function LowtideApp() {
       entryQuoteUsd: audit.pool.quotePriceUsd || 1,
       entryTvlUsd: audit.pool.tvlUsd,
       entrySkewPct: audit.pool.reserveSkew?.skewFromBalancedPct ?? null,
+      sourceKind,
+      sourceAddress,
     };
     savePaperPositions([pos, ...paperPositions]);
     setPaperNotice(`Opened ${fmtUsd(depositUsd)} Paper LP in ${audit.pool.name}. Track it anytime in My Paper LP Positions.`);
@@ -209,14 +281,27 @@ export function LowtideApp() {
     [payload.pools]
   );
 
+  const walletPaperCount = useMemo(
+    () => paperPositions.filter((pos) => pos.sourceKind === "wallet" || pos.sourceKind === "treasury").length,
+    [paperPositions]
+  );
+  const sandboxPaperCount = paperPositions.length - walletPaperCount;
+  const filteredPaperPositions = useMemo(() => {
+    if (paperFilter === "wallet") {
+      return paperPositions.filter((pos) => pos.sourceKind === "wallet" || pos.sourceKind === "treasury");
+    }
+    if (paperFilter === "sandbox") {
+      return paperPositions.filter((pos) => !pos.sourceKind || pos.sourceKind === "sandbox");
+    }
+    return paperPositions;
+  }, [paperPositions, paperFilter]);
+
   return (
     <div className="min-h-screen bg-[#070b12] text-slate-100">
       <header className="sticky top-0 z-30 border-b border-slate-800/90 bg-[#070b12]/90 backdrop-blur">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-cyan-400/30 bg-cyan-500/10 font-mono text-sm font-bold text-cyan-300">
-              LT
-            </div>
+            <LowtideLogo className="h-9 w-9 shrink-0" />
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-base font-semibold tracking-tight text-white">Lowtide</h1>
@@ -528,6 +613,51 @@ export function LowtideApp() {
         {/* Main Content Area */}
         {activeTab === "paper" ? (
           <section className="space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-slate-900/50 px-3.5 py-2.5 text-xs">
+              <p className="text-slate-400">
+                Local browser simulation (no wallet signature or onchain deposit). Positions are tagged by capital source:{" "}
+                <span className="font-mono text-slate-200">SANDBOX</span> vs. scanned{" "}
+                <span className="font-mono text-emerald-300">WALLET</span> /{" "}
+                <span className="font-mono text-amber-300">TREASURY</span>.
+              </p>
+              {paperPositions.length > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5 font-mono text-[11px]">
+                  <button
+                    type="button"
+                    onClick={() => setPaperFilter("all")}
+                    className={`rounded-lg border px-2.5 py-1 transition ${
+                      paperFilter === "all"
+                        ? "border-cyan-400/60 bg-cyan-500/15 text-cyan-200"
+                        : "border-slate-700/80 text-slate-400 hover:text-slate-200"
+                    }`}
+                  >
+                    All ({paperPositions.length})
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setPaperFilter("wallet")}
+                    className={`rounded-lg border px-2.5 py-1 transition ${
+                      paperFilter === "wallet"
+                        ? "border-emerald-400/60 bg-emerald-500/15 text-emerald-200"
+                        : "border-slate-700/80 text-slate-400 hover:text-slate-200"
+                    }`}
+                  >
+                    Wallet / Treasury ({walletPaperCount})
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setPaperFilter("sandbox")}
+                    className={`rounded-lg border px-2.5 py-1 transition ${
+                      paperFilter === "sandbox"
+                        ? "border-slate-400/60 bg-slate-700/40 text-slate-100"
+                        : "border-slate-700/80 text-slate-400 hover:text-slate-200"
+                    }`}
+                  >
+                    Sandbox ({sandboxPaperCount})
+                  </button>
+                </div>
+              )}
+            </div>
             {paperPositions.length === 0 ? (
               <div className="rounded-2xl border border-slate-800 bg-slate-900/40 p-10 text-center">
                 <p className="text-sm font-medium text-slate-200">No live Paper LP positions saved yet.</p>
@@ -537,7 +667,12 @@ export function LowtideApp() {
               </div>
             ) : (
               <div className="grid gap-3 md:grid-cols-2">
-                {paperPositions.map((pos) => {
+                {filteredPaperPositions.length === 0 && (
+                  <div className="rounded-xl border border-slate-800 bg-slate-900/40 p-6 text-center text-xs text-slate-400 md:col-span-2">
+                    No Paper LP positions match this filter yet.
+                  </div>
+                )}
+                {filteredPaperPositions.map((pos) => {
                   const live = poolByAddress.get(pos.poolAddress);
                   const elapsedHours = Math.max(0.1, (Date.now() - new Date(pos.entryAt).getTime()) / 3_600_000);
                   const elapsedDays = elapsedHours / 24;
@@ -569,6 +704,19 @@ export function LowtideApp() {
                             <span className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] uppercase text-cyan-300">
                               {pos.lane}
                             </span>
+                            {pos.sourceKind === "treasury" ? (
+                              <span className="rounded border border-amber-400/30 bg-amber-500/15 px-1.5 py-0.5 font-mono text-[10px] text-amber-300">
+                                SAMPLE TREASURY
+                              </span>
+                            ) : pos.sourceKind === "wallet" && pos.sourceAddress ? (
+                              <span className="rounded border border-emerald-400/30 bg-emerald-500/15 px-1.5 py-0.5 font-mono text-[10px] text-emerald-300">
+                                WALLET · {pos.sourceAddress.slice(0, 4)}...{pos.sourceAddress.slice(-4)}
+                              </span>
+                            ) : (
+                              <span className="rounded border border-slate-700 bg-slate-800 px-1.5 py-0.5 font-mono text-[10px] text-slate-400">
+                                SANDBOX
+                              </span>
+                            )}
                           </div>
                           <p className="mt-0.5 font-mono text-[11px] text-slate-400">
                             Opened {fmtUtcIso(pos.entryAt)} · Deposit {fmtUsd(pos.depositUsd)} · Fee {pos.feePct}%
@@ -667,13 +815,7 @@ export function LowtideApp() {
                         </div>
                       </div>
 
-                      <span
-                        className={`shrink-0 rounded-full border px-2 py-0.5 font-mono text-[10px] uppercase ${getRiskBadgeClasses(
-                          risk.level
-                        )}`}
-                      >
-                        {risk.level} risk
-                      </span>
+                      <RiskBadgeTooltip risk={risk} pool={pool} compact align="right" />
                     </div>
 
                     <div className="mt-3 grid grid-cols-3 gap-2 rounded-xl border border-slate-800/80 bg-slate-950/60 p-2.5 font-mono">
@@ -758,13 +900,7 @@ export function LowtideApp() {
                         <span className="rounded-md bg-slate-800 px-2 py-0.5 font-mono text-xs uppercase text-slate-300">
                           {selectedAudit.pool.dex}
                         </span>
-                        <span
-                          className={`rounded-full border px-2.5 py-0.5 font-mono text-xs ${getRiskBadgeClasses(
-                            selectedAudit.risk.level
-                          )}`}
-                        >
-                          {selectedAudit.risk.headline}
-                        </span>
+                        <RiskBadgeTooltip risk={selectedAudit.risk} pool={selectedAudit.pool} align="left" />
                       </div>
                       <p className="mt-1 font-mono text-[11px] text-slate-400">
                         Pool {shortAddress(selectedAudit.pool.address)} · {selectedAudit.pool.selectionReason}
