@@ -3,6 +3,7 @@
 > **TL;DR:** Headline LP APRs hide impermanent loss, deposit dilution, and decaying volume. Built for **Solana LPs, traders, and DAO treasuries**, Lowtide audits Safe Lane (stables, RWA, tokenized stocks) and Degen Lane pools with one transparent math engine to show what actually remained vs. 50/50 HODL.
 
 - **Live App:** https://lowtide-beta.vercel.app
+- **Demo Video:** https://drive.google.com/file/d/11sGCiE7zRsXmjUZUaKno-qe1HJZaqtyQ/view
 - **License:** [MIT](LICENSE)
 
 ---
