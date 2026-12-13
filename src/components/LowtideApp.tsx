@@ -20,6 +20,16 @@ import { LowtideLogo } from "./LowtideLogo";
 
 const PAPER_STORAGE_KEY = "lowtide_paper_positions_v1";
 
+function fmtKpiUsd(val: number, signed = false): string {
+  const abs = Math.abs(val);
+  if (abs >= 1_000_000) {
+    const sign = val < 0 ? "-" : signed && val > 0 ? "+" : "";
+    if (abs >= 1_000_000_000) return `${sign}${(abs / 1_000_000_000).toFixed(2)}B`;
+    return `${sign}${(abs / 1_000_000).toFixed(2)}M`;
+  }
+  return signed ? fmtSignedUsd(val) : fmtUsd(val);
+}
+
 type TaggedPaperPosition = PaperPosition & {
   sourceKind?: "sandbox" | "wallet" | "treasury";
   sourceAddress?: string | null;
@@ -920,7 +930,7 @@ export function LowtideApp() {
                     <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3">
                       <div className="text-[11px] text-slate-400">Diluted Fees ({selectedAudit.actualDays}D)</div>
                       <div className="mt-1 font-mono text-base font-semibold text-emerald-300">
-                        {fmtSignedUsd(selectedAudit.sim.feesEarnedUsd)}
+                        <span className="block truncate" title={fmtSignedUsd(selectedAudit.sim.feesEarnedUsd)}>{fmtKpiUsd(selectedAudit.sim.feesEarnedUsd, true)}</span>
                       </div>
                       <div className="mt-0.5 font-mono text-[10px] text-slate-500">
                         Headline {fmtPct(selectedAudit.fees.undilutedAprPct)} → Diluted {fmtPct(selectedAudit.fees.dilutedAprPct)} APR · current TVL
@@ -930,25 +940,33 @@ export function LowtideApp() {
                     <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3">
                       <div className="text-[11px] text-slate-400">Impermanent Loss</div>
                       <div className="mt-1 font-mono text-base font-semibold text-rose-300">
-                        {fmtSignedUsd(selectedAudit.sim.impermanentLossUsd)}
+                        <span className="block truncate" title={fmtSignedUsd(selectedAudit.sim.impermanentLossUsd)}>
+                          {fmtKpiUsd(selectedAudit.sim.impermanentLossUsd, true)}
+                        </span>
                       </div>
                       <div className="mt-0.5 font-mono text-[10px] text-slate-500">
                         {fmtPct(selectedAudit.sim.impermanentLossPct)} vs HODL · {selectedAudit.pool.isConcentrated ? "full-range floor (CLMM)" : "exact full-range AMM"}
                       </div>
                     </div>
 
-                    <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3">
+                    <div className="min-w-0 rounded-xl border border-slate-800 bg-slate-950/70 p-3">
                       <div className="text-[11px] text-slate-400">LP Final vs HODL</div>
-                      <div className="mt-1 font-mono text-base font-semibold text-white">
-                        {fmtUsd(selectedAudit.sim.lpTotalValueUsd)}
+                      <div
+                        className="mt-1 truncate font-mono text-base font-semibold text-white"
+                        title={fmtUsd(selectedAudit.sim.lpTotalValueUsd)}
+                      >
+                        {fmtKpiUsd(selectedAudit.sim.lpTotalValueUsd)}
                       </div>
-                      <div className="mt-0.5 font-mono text-[10px] text-slate-400">
-                        HODL: {fmtUsd(selectedAudit.sim.hodlValueUsd)} ({fmtPct(selectedAudit.sim.hodlReturnPct, true)})
+                      <div
+                        className="mt-0.5 truncate font-mono text-[10px] text-slate-400"
+                        title={fmtUsd(selectedAudit.sim.hodlValueUsd)}
+                      >
+                        HODL: {fmtKpiUsd(selectedAudit.sim.hodlValueUsd)} ({fmtPct(selectedAudit.sim.hodlReturnPct, true)})
                       </div>
                     </div>
 
                     <div
-                      className={`rounded-xl border p-3 ${
+                      className={`min-w-0 rounded-xl border p-3 ${
                         selectedAudit.sim.netVsHodlUsd >= 0
                           ? "border-emerald-500/40 bg-emerald-500/10"
                           : "border-rose-500/40 bg-rose-500/10"
@@ -956,11 +974,12 @@ export function LowtideApp() {
                     >
                       <div className="text-[11px] text-slate-300">Net LP Edge vs HODL</div>
                       <div
-                        className={`mt-1 font-mono text-base font-bold ${
+                        className={`mt-1 truncate font-mono text-base font-bold ${
                           selectedAudit.sim.netVsHodlUsd >= 0 ? "text-emerald-300" : "text-rose-300"
                         }`}
+                        title={fmtSignedUsd(selectedAudit.sim.netVsHodlUsd)}
                       >
-                        {fmtSignedUsd(selectedAudit.sim.netVsHodlUsd)}
+                        {fmtKpiUsd(selectedAudit.sim.netVsHodlUsd, true)}
                       </div>
                       <div className="mt-0.5 font-mono text-[10px] text-slate-300">
                         {fmtPct(selectedAudit.sim.netVsHodlPct, true)} relative edge
