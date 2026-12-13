@@ -24,8 +24,8 @@ function fmtKpiUsd(val: number, signed = false): string {
   const abs = Math.abs(val);
   if (abs >= 1_000_000) {
     const sign = val < 0 ? "-" : signed && val > 0 ? "+" : "";
-    if (abs >= 1_000_000_000) return `${sign}${(abs / 1_000_000_000).toFixed(2)}B`;
-    return `${sign}${(abs / 1_000_000).toFixed(2)}M`;
+    if (abs >= 1_000_000_000) return sign + "$" + (abs / 1_000_000_000).toFixed(2) + "B";
+    return sign + "$" + (abs / 1_000_000).toFixed(2) + "M";
   }
   return signed ? fmtSignedUsd(val) : fmtUsd(val);
 }
