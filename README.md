@@ -1,6 +1,6 @@
 # Lowtide — Honest Solana LP Yield & Risk Auditor
 
-> **TL;DR:** Headline LP APRs hide impermanent loss, deposit dilution, and decaying volume. Built for **Solana LPs, traders, and DAO treasuries**, Lowtide audits Safe Lane (stables, RWA, tokenized stocks) and Degen Lane pools with one transparent math engine to show what actually remained vs. 50/50 HODL.
+> **TL;DR:** Headline LP APRs hide impermanent loss, deposit dilution, and decaying volume. Built for **Solana LPs, traders, and DAO treasuries**, Lowtide audits Safe Lane (stables, RWA, LSTs, BTC pairs, tokenized stocks) and Degen Lane pools with one transparent math engine to show what actually remained vs. 50/50 HODL.
 
 - **Live App:** https://lowtide-beta.vercel.app
 - **Demo Video:** https://drive.google.com/file/d/11sGCiE7zRsXmjUZUaKno-qe1HJZaqtyQ/view
@@ -10,7 +10,7 @@
 
 ## Screenshots
 
-| Safe Lane (Stables, RWA & NYSE Gap Audit) | Degen Lane (Risk-First Reality Check) |
+| Safe Lane (Stables, LST, BTC & NYSE Gap Audit) | Degen Lane (Risk-First Reality Check) |
 |---|---|
 | ![Safe Lane](docs/screenshots/safe-lane.png) | ![Degen Lane](docs/screenshots/degen-lane.png) |
 
@@ -26,8 +26,9 @@
 2. **Live Deposit Dilution:** Entering a custom amount—or loading an actual Solana wallet/treasury—recalculates every pool's diluted fee share (`Deposit / (TVL + Deposit)`) in real time.
 3. **Read-Only Solana RPC Wallet & Treasury Scanner:** Connect Phantom/Solflare, paste any Solana mainnet address, or click **Load Sample Treasury** to scan idle `SOL`, SPL, and Token-2022 balances and resolve token symbols and USD prices dynamically via CoinGecko.
 4. **Asset-Specific Risk Audits & Interactive Tooltips:** Every risk badge includes a hover breakdown of the exact triggered flags (including CLMM tick-skew notes for stablecoin pools):
-   - **Stablecoins:** Live reserve composition skew as an early depeg signal alongside 30-day max price deviation from `$1.00`.
+   - **Stablecoins (`USDT/USDC`, `PYUSD/USDC`):** Live reserve composition skew as an early depeg signal alongside 30-day max price deviation from `$1.00`.
    - **Tokenized NYSE Stocks (`NVDAx/USDC`, `TSLAx/USDC`):** Hourly OHLCV comparison of NYSE market-hours vs. off-hours volume and whether weekend fee yield covered Monday-open gap IL.
+   - **LSTs & BTC Pairs (`JitoSOL/SOL`, `mSOL/SOL`, `cbBTC/WBTC`, `cbBTC/USDC`):** Non-USD quote pairs use token-denominated OHLCV (`currency=token`) to separate relative-pair IL from USD price moves, alongside live reserve composition.
    - **Degen Pools:** Risk verdict displayed ahead of APR, 30-day volume decay and half-life from peak, 24h buy/sell flow breakdown, and PumpSwap onchain `liquidity_events`.
 5. **Paper LP Tracker (Source-Tagged):** Open local simulated LP positions in `localStorage` without wallet signing or onchain deposits. Positions are automatically tagged by capital source (`SANDBOX`, scanned `WALLET`, or `SAMPLE TREASURY`) with dedicated filter tabs to track live LP vs. 50/50 HODL performance and reserve-skew drift.
 
