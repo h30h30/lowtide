@@ -584,7 +584,7 @@ export function LowtideApp() {
                   : "border-slate-800 bg-slate-900/60 text-slate-400 hover:text-slate-200"
               }`}
             >
-              Safe Lane · Stables, RWA & Stocks ({safePools.length})
+              Safe Lane · Stables, LST, BTC & Stocks ({safePools.length})
             </button>
 
             <button
@@ -876,6 +876,17 @@ export function LowtideApp() {
                       {pool.lane === "safe" && pool.category === "rwa" && (
                         <span className="text-amber-300">
                           Low swap turnover — fees barely offset idle RWA yield
+                        </span>
+                      )}
+                      {pool.lane === "safe" && pool.category === "lst" && (
+                        <span className="text-cyan-300/90">
+                          Correlated LST pair — staking yield drives gradual rate drift
+                        </span>
+                      )}
+                      {pool.lane === "safe" && pool.category === "btc" && pool.reserveSkew && (
+                        <span className="text-slate-300">
+                          Reserve Split: {pool.baseSymbol} {pool.reserveSkew.baseSharePct.toFixed(0)}% / {pool.quoteSymbol}{" "}
+                          {pool.reserveSkew.quoteSharePct.toFixed(0)}%
                         </span>
                       )}
                       {pool.lane === "degen" && (
